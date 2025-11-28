@@ -232,7 +232,7 @@ export default function Navigation() {
                     <div className="space-y-4">
                       <div className="flex items-center space-x-3 text-muted-foreground">
                         <Mail className="w-5 h-5 text-primary" />
-                        <span className="text-sm">dineshrahulvb@gmail.com</span>
+                        <span className="text-sm">dinesh@uprootinnovation.com</span>
                       </div>
                       <div className="flex items-center space-x-3 text-muted-foreground">
                         <Phone className="w-5 h-5 text-primary" />

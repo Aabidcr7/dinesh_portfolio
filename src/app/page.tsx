@@ -387,7 +387,7 @@ export default function Home() {
               >
                 {[
                   { icon: MapPin, text: "Chennai, India" },
-                  { icon: Mail, text: "dineshrahulvb@gmail.com" },
+                  { icon: Mail, text: "dinesh@uprootinnovation.com" },
                   { icon: Phone, text: "+91-8637656625" },
                 ].map((item, index) => (
                   <motion.div
@@ -998,7 +998,7 @@ export default function Home() {
                       </div>
                       <div>
                         <h4 className="font-semibold">Email</h4>
-                        <p className="text-muted-foreground">dineshrahulvb@gmail.com</p>
+                        <p className="text-muted-foreground">dinesh@uprootinnovation.com</p>
                       </div>
                     </div>
                     
